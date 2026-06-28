@@ -1,6 +1,6 @@
 # T-Bank Travel: EDA & Product Hypotheses
 
-Exploratory data analysis on T-Bank's travel service dataset (~700k rows).  
+Exploratory data analysis on T-Bank's travel service dataset (~800k rows).  
 Focus: user behaviour, hotel booking conversion drivers, and cross-sell opportunity sizing.
 
 ---
